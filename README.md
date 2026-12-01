@@ -210,11 +210,3 @@ The model gets the sign right in every case except $d = 0.3$, which is right at 
 4. Run [benchmark.ipynb](benchmark.ipynb) top to bottom. The full benchmark takes about 20–25 minutes. It prints the fitted $\alpha$ and $\gamma$ with confidence intervals and writes the figures to `graphs/`. To model a different network speed, change `INTERNET_SPEED` (in Mbps) at the top.
 
 Your constants will differ with your hardware, but $\gamma/\alpha$, and therefore $d_{\text{crit}}$, should land in the same range.
-
-## References
-
-- G. H. Golub & C. F. Van Loan, *Matrix Computations*, 4th ed., 2013. The classical $O(n^3)$ framing.
-- T. A. Davis, *Direct Methods for Sparse Linear Systems*, SIAM, 2006. Sparse formats, including coordinate (triplet) storage.
-- A. Buluç & J. R. Gilbert, "Parallel Sparse Matrix-Matrix Multiplication and Indexing", *SIAM J. Sci. Comput.* 34(4), 2012.
-- J.-W. Hong & H. T. Kung, "I/O complexity: The red-blue pebble game", STOC 1981. Data movement as a first-class cost.
-- G. Ballard, *Avoiding Communication in Dense Linear Algebra*, PhD thesis, UC Berkeley, 2013.
