@@ -1,12 +1,4 @@
 .venv
 .env
-write-up/main.aux
-write-up/main.bbl
-write-up/main.blg
-write-up/main.f*
-write-up/main.out
-write-up/main.synctex.gz
-write-up/main.log
-write-up/main.s*
 .python-version
 todo.md
